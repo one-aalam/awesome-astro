@@ -42,6 +42,7 @@ Look for __NEW__ against the post titles to find the blogs published after Astro
 - [How to Implement RBAC (Role-Based Access Control) in Astro Framework](https://www.permit.io/blog/how-to-implement-rbac-role-based-access-control-in-astro-framework) __NEW__
 - [How to use Goodreads data in Astro](https://sadman.ca/posts/how-to-use-goodreads-data-in-astro/) __NEW__
 - [Set up FlyonUI with Astro using Tailwind CSS](https://flyonui.com/docs/framework-integrations/astro/)
+- [How I Built a 668-Page, 5-Language Static Travel Platform with Astro & a SHA-256 Fact Registry](https://dev.to/yigitbasi/how-i-built-a-668-page-5-language-static-travel-platform-with-astro-a-sha-256-fact-registry-46j2) - __NEW__
 
 
 ## 📹 Videos/Screencasts/Twitch
