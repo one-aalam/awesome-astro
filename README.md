@@ -201,4 +201,4 @@ Pre 1.0
 - [Goldplated Photos](https://goldplated.photos) - Self-hosted photo gallery with file-based storage, password protection, and PhotoSwipe lightbox ([Source](https://github.com/klukacin/goldplated-photos))
 - [PolyGlyph](https://polyglyph.io/) - AI-powered SVG generation and editing tool built with Astro and Svelte 5
 - [Watchboard](https://artemiop.com/watchboard/) - AI-powered intelligence dashboard platform with 48 trackers, CesiumJS 3D globe, Leaflet maps, and nightly automated data updates ([Source](https://github.com/ArtemioPadilla/watchboard))
-
+- [Türkiye Vibe](https://turkiyevibe.com/) - Ad-free, 5-language (EN, DE, RU, PL, TR) static travel logistics platform built with Astro (660+ pages, SHA-256 translation parity, build-time PNG OG cards, and `/llms.txt`).
