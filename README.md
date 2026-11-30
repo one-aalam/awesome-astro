@@ -164,6 +164,7 @@ Pre 1.0
 - [Rokt](https://www.rokt.com/)
 - [Backlight](https://backlight.dev/)
 - [Apparently.cz](https://apparently.cz)
+- [Uttily](https://uttily.com/) - 29 static Astro sites with 550+ free client-side tools (PDF, image, video via WASM), localized into 11 languages.
 - [Replicant.band](https://replicant.band/)
 - [animerdesateliers.com](https://animerdesateliers.com/)
 - [reindeere.ca](https://reindeere.ca/)
