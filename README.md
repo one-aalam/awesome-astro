@@ -157,6 +157,7 @@ Pre 1.0
 
 ## Built with Astro
 - https://astro.build/showcase/ (__Official Showcase Directory__)
+- [Typeroll CMS](https://typeroll.com/) - Open-source CMS with a browser editor and MCP server that publishes static Astro websites. ([GitHub](https://github.com/Typeroll/typeroll))
 - [Designcember](https://designcember.com/#3rd)
 - [Serverless(CSS Tricks)](https://serverless.css-tricks.com/)
 - [Trivago - Tech Blog](https://tech.trivago.com/)
