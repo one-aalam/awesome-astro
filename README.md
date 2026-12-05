@@ -201,4 +201,5 @@ Pre 1.0
 - [Goldplated Photos](https://goldplated.photos) - Self-hosted photo gallery with file-based storage, password protection, and PhotoSwipe lightbox ([Source](https://github.com/klukacin/goldplated-photos))
 - [PolyGlyph](https://polyglyph.io/) - AI-powered SVG generation and editing tool built with Astro and Svelte 5
 - [Watchboard](https://artemiop.com/watchboard/) - AI-powered intelligence dashboard platform with 48 trackers, CesiumJS 3D globe, Leaflet maps, and nightly automated data updates ([Source](https://github.com/ArtemioPadilla/watchboard))
+- [GitHub Star Tracker 10K](https://joshi595.github.io/github-star-tracker-10k/) - Explorer for every GitHub repository with 10,000+ stars, with daily star history and weekly reports ([Source](https://github.com/Joshi595/github-star-tracker-10k))
 
