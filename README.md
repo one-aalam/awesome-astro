@@ -128,6 +128,7 @@ Pre 1.0
 - [Accessible Astro Components](https://www.npmjs.com/package/accessible-astro-components)
 - [Astro Eleventy Image](https://github.com/Princesseuh/astro-eleventy-img)
 - [Astro Forms](https://github.com/jackmerrill/AstroForms) - Forms in Astro made easy
+- [MinuteForm component](https://github.com/vedetile-code/minuteform-integrations/tree/main/astro) - Zero-framework contact form component with a honeypot field that works with JavaScript off; posts to the Minuteform form backend (free plan)
 - [Astro Auto-import](https://github.com/delucis/astro-auto-import) - Auto-import components in Astro projects
 - [Astro Collection](https://github.com/JulianCataldo/astro) - An Astro components and configurations collection
 - [Astro Link](https://www.npmjs.com/package/astro-link) - Detects external / anchor / same domain / mail / telephone href, and apply optimizations accordingly
