@@ -201,4 +201,5 @@ Pre 1.0
 - [Goldplated Photos](https://goldplated.photos) - Self-hosted photo gallery with file-based storage, password protection, and PhotoSwipe lightbox ([Source](https://github.com/klukacin/goldplated-photos))
 - [PolyGlyph](https://polyglyph.io/) - AI-powered SVG generation and editing tool built with Astro and Svelte 5
 - [Watchboard](https://artemiop.com/watchboard/) - AI-powered intelligence dashboard platform with 48 trackers, CesiumJS 3D globe, Leaflet maps, and nightly automated data updates ([Source](https://github.com/ArtemioPadilla/watchboard))
+- [PedalSort](https://pedalsort.com) - Guitar pedal clone and 72-circuit lineage directory built with Astro 5 Hybrid SSR + React 19 Islands on Cloudflare Workers, D1 (FTS5), R2, and Vectorize ([Architecture](https://pedalsort.com/blog/building-pedalsort-on-cloudflare-astro))
 
