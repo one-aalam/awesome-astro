@@ -161,6 +161,7 @@ Pre 1.0
 - [Serverless(CSS Tricks)](https://serverless.css-tricks.com/)
 - [Trivago - Tech Blog](https://tech.trivago.com/)
 - [Taiwan.md](https://taiwan.md) - Open-source, AI-friendly knowledge base about Taiwan. 400+ Markdown articles, bilingual, knowledge graph, and public API. ([GitHub](https://github.com/frank890417/taiwan-md) — 600+ ⭐)
+- [islam.museum](https://islam.museum) - Open-source digital museum of Islamic history and knowledge graph, published in seven languages with a public API. ([GitHub](https://github.com/amado2k5/islam-museum))
 - [Rokt](https://www.rokt.com/)
 - [Backlight](https://backlight.dev/)
 - [Apparently.cz](https://apparently.cz)
