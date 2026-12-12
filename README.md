@@ -154,6 +154,7 @@ Pre 1.0
 - [ParaglideJS](https://inlang.com/m/iljlwzfs/library-inlang-paraglideJsAdapterAstro) - A tiny, type-safe i18n integration that only ships messages used on islands to the client.
 - [astro-cloudflare-pages-headers](https://github.com/martinsilha/astro-cloudflare-pages-headers) - A lightweight integration for Astro that automatically generates a Cloudflare Pages `_headers` file for deployments based on your server header configuration.
 - [@aeorank/astro](https://github.com/vinpatel/aeorank) - AEO (Answer Engine Optimization) integration for Astro — generates llms.txt, schema.json, and more AI-readable files
+- [astro-a11y](https://github.com/Stan69000/astro-a11y) - Accessibility checks for Astro: scans every built page with Playwright and axe-core at the end of the build, with RGAA 4.1.2 mapping and HTML, JSON and Markdown reports
 
 ## Built with Astro
 - https://astro.build/showcase/ (__Official Showcase Directory__)
