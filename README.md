@@ -181,6 +181,7 @@ Pre 1.0
 - [component-party.dev](https://component-party.dev/)
 - [linkhub.online](https://linkhub.online/) ([Source](https://twitter.com/lnkhub/status/1545522582211936256))
 - [firefla.me](https://www.firefla.me/)
+- [GMV](https://gmv.dev/) - Independent e-commerce AI tool directory, MCP server catalog, open CC-BY 4.0 datasets, and zero-login merchant calculators built with Astro 5 on Cloudflare Workers.
 - [jmae.xyz](https://jmae.xyz/work/)
 - [meteor10](https://meteor10.sachagreif.com/)
 - [Astro Hackathon Showcase](https://hackathon-1-0-projects.vercel.app/)
