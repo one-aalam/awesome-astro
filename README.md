@@ -115,6 +115,10 @@ Pre 1.0
 - [Brook 2](https://github.com/holger1411/astro-brook) - Minimalist Astro 6 blog template with Tailwind CSS 4, content collections, MDX, dark mode and clean typography
 - [APEX](https://templatedeck.com/templates/apex) - Premium multi-page B2B SaaS template with Astro 6, Tailwind CSS 4, shadcn/ui, dark mode, 16 page templates and AI-first AGENTS.md workflows
 - [Tailcast](https://github.com/matt765/Tailcast) - Dark-themed website template built with Astro and Tailwind CSS. 8 pages, SEO optimization, and view transitions.
+- [LaunchDeck Astro Lite](https://github.com/doyzfin/launchdeck-astro-lite) - Free MIT Astro 7 and Tailwind CSS v4 waitlist and coming-soon page with three light/dark palettes and one typed config file.
+- [CraftFolio Astro Lite](https://github.com/doyzfin/craftfolio-astro-lite) - Free MIT single-page developer portfolio built with Astro 7 and Tailwind CSS v4, three WCAG AA palettes and zero tracking scripts.
+- [DirStack Astro Lite](https://github.com/doyzfin/dirstack-astro-lite) - Free MIT single-page searchable directory starter built with Astro 7 and Tailwind CSS v4, instant search and category filters.
+- [InkPress Astro Lite](https://github.com/doyzfin/inkpress-astro-lite) - Free MIT minimal 5-page MDX reading blog built with Astro 7 and Tailwind CSS v4, keyboard search (/), RSS and sitemap.
   
 ## Astro Packages/Libraries
 - [Astro SEO](https://github.com/jonasmerlin/astro-seo) - Better SEO with Astro
