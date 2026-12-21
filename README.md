@@ -201,5 +201,5 @@ Pre 1.0
 - [Goldplated Photos](https://goldplated.photos) - Self-hosted photo gallery with file-based storage, password protection, and PhotoSwipe lightbox ([Source](https://github.com/klukacin/goldplated-photos))
 - [PolyGlyph](https://polyglyph.io/) - AI-powered SVG generation and editing tool built with Astro and Svelte 5
 - [Watchboard](https://artemiop.com/watchboard/) - AI-powered intelligence dashboard platform with 48 trackers, CesiumJS 3D globe, Leaflet maps, and nightly automated data updates ([Source](https://github.com/ArtemioPadilla/watchboard))
-- [HealthVietnam.com](https://healthvietnam.com) - Multilingual open-knowledge health platform built with Astro and Cloudflare Workers: 16 WHO Asia-Pacific clinical calculators, 5 agent skills, and a zero-auth remote MCP server ([Source](https://github.com/healthvietnam/healthvietnam.com))
+- [HealthVietnam.com](https://healthvietnam.com) - Multilingual open-knowledge health platform built with Astro and Cloudflare Workers: 60 clinical calculators, 52 health quizzes, 5 agent skills, and a zero-auth remote MCP server ([Source](https://github.com/healthvietnam/healthvietnam.com))
 
