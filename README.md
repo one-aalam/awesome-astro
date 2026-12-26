@@ -201,4 +201,5 @@ Pre 1.0
 - [Goldplated Photos](https://goldplated.photos) - Self-hosted photo gallery with file-based storage, password protection, and PhotoSwipe lightbox ([Source](https://github.com/klukacin/goldplated-photos))
 - [PolyGlyph](https://polyglyph.io/) - AI-powered SVG generation and editing tool built with Astro and Svelte 5
 - [Watchboard](https://artemiop.com/watchboard/) - AI-powered intelligence dashboard platform with 48 trackers, CesiumJS 3D globe, Leaflet maps, and nightly automated data updates ([Source](https://github.com/ArtemioPadilla/watchboard))
+- [Regional Price Index](https://regionalpriceindex.com/) - Daily observed multi-channel regional price database (App Store, Google Play, Web, Steam) with PPP affordability and CC BY 4.0 open datasets ([Open Data](https://github.com/vidneat/regional-price-index-data))
 
