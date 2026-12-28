@@ -116,6 +116,8 @@ Pre 1.0
 - [APEX](https://templatedeck.com/templates/apex) - Premium multi-page B2B SaaS template with Astro 6, Tailwind CSS 4, shadcn/ui, dark mode, 16 page templates and AI-first AGENTS.md workflows
 - [Tailcast](https://github.com/matt765/Tailcast) - Dark-themed website template built with Astro and Tailwind CSS. 8 pages, SEO optimization, and view transitions.
   
+- [Astro Contractor & Home-Project Starter](https://github.com/instabids/contractor-starter-astro) - Static-first MIT Astro 5 starter theme with keyless material calculators and 47 offline bilingual Open Home Quote Standard (OHQS) scope forms.
+
 ## Astro Packages/Libraries
 - [Astro SEO](https://github.com/jonasmerlin/astro-seo) - Better SEO with Astro
 - [Astro Stylesheet Component](https://www.npmjs.com/package/astro-stylesheet) - Abstract the monotony of adding stylesheets to any Astro project
